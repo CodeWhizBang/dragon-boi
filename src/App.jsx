@@ -5,8 +5,8 @@ import Types from "./components/Types";
 const App = () => {
   return (
     <div className="w-screen h-screen flex flex-col">
-      <Header className={'bg-[#1f2937] h-20 flex flex-row justify-between'}/>
-      <Intro className={'bg-yellow-300'} />
+      <Header className={'bg-[#1f2937]  flex flex-row justify-between'}/>
+      <Intro className={'bg-[#1f2937] p-20 flex flex-row justify-center'} />
       <Types className={'bg-blue-400'}/>
     </div>
   );
