@@ -1,10 +1,14 @@
+import Header from "./components/Header";
+import Intro from "./components/Intro";
+import Types from "./components/Types";
+
 const App = () => {
   return (
-    <>
-      <h1 className="text-3xl font-bold underline text-red-500">
-        Hello world!
-      </h1>
-    </>
+    <div className="w-screen h-screen flex flex-col">
+      <Header className={'bg-[#1f2937] h-20 flex flex-row justify-between'}/>
+      <Intro className={'bg-yellow-300'} />
+      <Types className={'bg-blue-400'}/>
+    </div>
   );
 };
 
