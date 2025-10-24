@@ -12,8 +12,8 @@ const App = () => {
       <Intro className={"bg-[#1f2937] p-20 flex flex-row justify-center"} />
       <Types className={"bg-white flex flex-col items-center"} />
       <Quote
-        content={`"If I chew something up, all of the pieces are mine. If I can take it from you, it's mine." `}
-        author={"-- Anonymous Shiba Inu "}
+        content={`"Being this cute is exhausting. It's a full-time job, you know!" `}
+        author={"-- Rory The Littlest Dragon "}
       />
       <NewsLetter />
       <Copyright/>
