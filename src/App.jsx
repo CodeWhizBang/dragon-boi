@@ -1,5 +1,6 @@
 import Header from "./components/Header";
 import Intro from "./components/Intro";
+import NewsLetter from "./components/NewsLetter";
 import { Quote } from "./components/Quote";
 import Types from "./components/Types";
 
@@ -13,6 +14,7 @@ const App = () => {
         content={`"If I chew something up, all of the pieces are mine. If I can take it from you, it's mine." `}
         author={"-- Anonymous Shiba Inu "}
       />
+      <NewsLetter />
     </div>
   );
 };
