@@ -1,3 +1,4 @@
+import Copyright from "./components/Copyright";
 import Header from "./components/Header";
 import Intro from "./components/Intro";
 import NewsLetter from "./components/NewsLetter";
@@ -15,6 +16,7 @@ const App = () => {
         author={"-- Anonymous Shiba Inu "}
       />
       <NewsLetter />
+      <Copyright/>
     </div>
   );
 };
