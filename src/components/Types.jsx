@@ -1,6 +1,4 @@
-import React from "react";
 import Gallery from "./Gallery";
-import dragonImage from "../assets/baby-dragon.png";
 import cricketImage from "../assets/cricket.png";
 import foodImage from "../assets/food.png";
 import breakFastImage from "../assets/breakfast.png";
